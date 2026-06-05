@@ -1,0 +1,203 @@
+{
+  "orders": [
+    {
+      "id": "1738617168325",
+      "company": "New Company LLC",
+      "type": "Entity Formation",
+      "entityType": "LLC",
+      "entityName": "New Company LLC",
+      "state": "Texas",
+      "date": "2023-02-15",
+      "completionDate": "N/A",
+      "placedBy": "Nandakumar rowote",
+      "accountManager": "Pending Assignment",
+      "status": "Draft",
+      "contact": {
+        "name": "Nondakumar rowote",
+        "phone": "9836742109",
+        "email": "nondkumar@redberyl.com"
+      },
+      "items": [
+        {
+          "name": "Articles of Organization - TX LLC",
+          "price": 300.00,
+          "description": "The filing fee for the application as per the state selected Government fee"
+        }
+      ],
+      "history": [
+        {
+          "title": "ORDER CREATED",
+          "date": "Feb 15, 2023",
+          "description": "Order created successfully. Draft saved.",
+          "updatedBy": "Nondakumar rowote"
+        }
+      ]
+    },
+    {
+      "id": "1739617440084",
+      "company": "New Company LLC",
+      "type": "Entity Formation",
+      "entityType": "LLC",
+      "entityName": "New Company LLC",
+      "state": "Texas",
+      "date": "2023-02-15",
+      "completionDate": "N/A",
+      "placedBy": "Nandakumar rowote",
+      "accountManager": "Pending Assignment",
+      "status": "Draft",
+      "contact": {
+        "name": "Nandakumar rowote",
+        "phone": "9836742109",
+        "email": "nondkumar@redberyl.com"
+      },
+      "items": [
+        {
+          "name": "Articles of Organization - TX LLC",
+          "price": 300.00,
+          "description": "The filing fee for the application as per the state selected Government fee"
+        },
+        {
+          "name": "Registered Agent Service",
+          "price": 150.00,
+          "description": "Annual registered agent service in Texas"
+        }
+      ],
+      "history": [
+        {
+          "title": "ORDER CREATED",
+          "date": "Feb 15, 2023",
+          "description": "Order created successfully. Draft saved.",
+          "updatedBy": "Nandakumar rowote"
+        }
+      ]
+    },
+    {
+      "id": "952271",
+      "company": "RedBeryl Tech Solutions LLC",
+      "type": "Entity Formation",
+      "entityType": "LLC",
+      "entityName": "RedBeryl Tech",
+      "state": "California",
+      "date": "2025-02-14",
+      "completionDate": "February 14, 2025",
+      "placedBy": "Nandakumar rowote",
+      "accountManager": "Pending Assignment",
+      "status": "Completed",
+      "contact": {
+        "name": "Nandakumar rowote",
+        "phone": "96 36 / 42100",
+        "email": "nandakumar@redberyl.com"
+      },
+      "items": [
+        {
+          "name": "Articles of Organization - AL LLC",
+          "price": 490.00,
+          "description": "The filing fee for the application as per the state 2clected Government toe"
+        },
+        {
+          "name": "Registered Agent",
+          "price": 290.00,
+          "description": "Registered Agent service for 1 year"
+        }
+      ],
+      "history": [
+        {
+          "title": "ORDER CREATED",
+          "date": "Feb 14, 2026",
+          "description": "Order created successfully.",
+          "updatedBy": "Nandakumar rowote"
+        },
+        {
+          "title": "ORDER CREATED",
+          "date": "Feb 10, 2023",
+          "description": "Order created successfully.",
+          "updatedBy": "Nandakumar rowote"
+        }
+      ]
+    },
+    {
+      "id": "1840192348512",
+      "company": "Starlight Ventures Inc",
+      "type": "Registered Agent",
+      "entityType": "Corporation",
+      "entityName": "Starlight Ventures Inc",
+      "state": "California",
+      "date": "2026-04-10",
+      "completionDate": "N/A",
+      "placedBy": "John Doe",
+      "accountManager": "Sarah Connor",
+      "status": "In Progress",
+      "contact": {
+        "name": "John Doe",
+        "phone": "5550199283",
+        "email": "jdoe@starlight.io"
+      },
+      "items": [
+        {
+          "name": "Registered Agent Service",
+          "price": 290.00,
+          "description": "Registered agent service for California Corporation"
+        }
+      ],
+      "history": [
+        {
+          "title": "ORDER IN PROGRESS",
+          "date": "Apr 12, 2026",
+          "description": "Verification of corporation status is in progress.",
+          "updatedBy": "Sarah Connor"
+        },
+        {
+          "title": "ORDER CREATED",
+          "date": "Apr 10, 2026",
+          "description": "Order created and payment processed.",
+          "updatedBy": "John Doe"
+        }
+      ]
+    },
+    {
+      "id": "1940192348513",
+      "company": "Blue Sky Consulting LLC",
+      "type": "Corporate Filing",
+      "entityType": "LLC",
+      "entityName": "Blue Sky Consulting LLC",
+      "state": "Florida",
+      "date": "2026-05-01",
+      "completionDate": "May 15, 2026",
+      "placedBy": "Alice Smith",
+      "accountManager": "Emily Watson",
+      "status": "Shipped",
+      "contact": {
+        "name": "Alice Smith",
+        "phone": "3051122334",
+        "email": "alice@bluesky.com"
+      },
+      "items": [
+        {
+          "name": "Annual Report Filing - Florida",
+          "price": 150.00,
+          "description": "Annual report filing fee and service charge"
+        }
+      ],
+      "history": [
+        {
+          "title": "ORDER SHIPPED",
+          "date": "May 15, 2026",
+          "description": "Completed annual report documents delivered to client email.",
+          "updatedBy": "Emily Watson"
+        },
+        {
+          "title": "ORDER IN PROGRESS",
+          "date": "May 03, 2026",
+          "description": "Annual report details drafted and verified.",
+          "updatedBy": "Emily Watson"
+        },
+        {
+          "title": "ORDER CREATED",
+          "date": "May 01, 2026",
+          "description": "Order created successfully.",
+          "updatedBy": "Alice Smith"
+        }
+      ]
+    }
+  ]
+}

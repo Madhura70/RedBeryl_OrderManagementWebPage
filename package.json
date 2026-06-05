@@ -1,0 +1,18 @@
+{
+  "name": "vstate-order-management",
+  "version": "1.0.0",
+  "description": "Full-stack Order Management system for vState",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix frontend",
+    "server": "nodemon server/index.js",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run frontend\"",
+    "start": "node server/index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.0"
+  }
+}
